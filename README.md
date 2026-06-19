@@ -15,8 +15,13 @@ xldplx@system:~$ ./whoami.sh
 [✔] Tools      : Docker, Git, Linux
 
 > METRICS:
-[✔] Keyboard Input :: 195 WPM (Target: 200 WPM)
-[✔] Active Branch  :: Main (Building & Iterating)
-[✔] Status         :: Upstream Synchronized
+[✔] Keyboard Input : 195 WPM (Target: 200 WPM)
+[✔] Mood Driver    : Active (Building & Iterating)
+[✔] Status         : Upstream Synchronized
+
+> SUBSYSTEMS:
+[✔] Aim       : Precision Flicking Enthusiast
+[✔] Input     : High-Speed Tactile Typist
+[✔] Logic     : Theoretical & Discrete Mathematics
 
 xldplx@system:~$ echo "everything happens for a reason."
